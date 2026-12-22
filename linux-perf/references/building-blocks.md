@@ -70,7 +70,7 @@ Check whether the binary has DWARF debug info and, if it doesn't, offer to recom
 
 ### Step 1 — Identify the binary
 
-Determine the full path of the binary to be profiled from the user's command or from the installed test directory (e.g., for phoronix tests: `~/.phoronix-test-suite/installed-tests/pts/<test-name>/`).
+Identify the exact binary from the workload command or benchmark manifest. Check its build ID against the recording when available.
 
 ### Step 2 — Check for DWARF debug info
 
@@ -88,9 +88,9 @@ nm <binary> 2>/dev/null | head -3 || echo "stripped"
 
 ### Step 3 — Offer to recompile (if DWARF absent)
 
-> ⛔ **If the workload is `pts/<name>`, STOP here.** Do not attempt any manual recompilation. The `phoronix-test-suite` skill MUST handle the rebuild — invoke it now if not already done. It owns source extraction, `-g` injection, and binary deployment for all PTS tests.
+For managed benchmarks use their supported build workflow only when authorized. Preserve installed binaries and record any differences between the original and profiling builds. If a rebuild is outside scope, continue with the existing symbols and note limitations.
 
-For all other workloads, **check for a build skill first** (see priority table below). If
+For other workloads, **check for a build skill first** (see priority table below). If
 no skill is available, ask the user:
 > *"The binary has no debug info (`-g` was not used at compile time), so `perf annotate` will show assembly addresses only — no source line numbers. Would you like me to recompile with `-g` for better annotation? (I'll re-run the profiling after.)"*
 
