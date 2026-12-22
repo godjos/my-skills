@@ -1,6 +1,21 @@
 {
   "version": 1,
   "entries": {
+    "drawio": {
+      "source": "https://github.com/jgraph/drawio-mcp/plugins/antigravity/skills/drawio",
+      "type": "github-subdir",
+      "installed_at": "2026-12-22T13:42:57.5821002+08:00",
+      "repo_url": "https://github.com/jgraph/drawio-mcp.git",
+      "subdir": "plugins/antigravity/skills/drawio",
+      "version": "49a92fb",
+      "tree_hash": "ed871b2c3e44c4f41471d9728a26582c45333681",
+      "commit": "49a92fbb879509072b206e686fdd7102d0a2563e",
+      "file_hashes": {
+        "SKILL.md": "sha256:9d029102d7bc2af063ccc8eeddf372443f6982e99ed964e602d31b3ca3a7f740",
+        "scripts/find-shapes.js": "sha256:374010b6c82387c552dd9ce0207d784b0229015d96e2bef1856bb3745a943944",
+        "scripts/mermaid-to-drawio.js": "sha256:eedf10404ffbb0f8b8feeb88b329866062479be723abbc59deba5aee1b4e5e6e"
+      }
+    },
     "frontend-design": {
       "source": "https://github.com/anthropics/skills/skills/frontend-design",
       "type": "github-subdir",
